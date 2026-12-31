@@ -34,7 +34,12 @@
    "id": "claude",
    "name": "Claude",
    "photo": "people/claude-7c528f7b.jpg"
+  },
+  {
+   "id": "barks",
+   "name": "Barks",
+   "photo": "people/barks-535c8825.jpg"
   }
  ],
- "rev": 7
+ "rev": 8
 }
