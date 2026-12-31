@@ -12,7 +12,8 @@
    "id": "harry",
    "name": "Harry",
    "photo": "people/harry-66674fd7.jpg",
-   "host": true
+   "host": true,
+   "mail": "cAMJzLmYq2MZ9svFdLot5vvH/Hdn91Zi/dSXQ/hZCQ7xE/WEQAJTcw1fW2YSdXCraf/AwATpQVOru1YCThGkwRxISKwX9TFvX7u5hqAhBfBHCxpRFe3WLMBsvM6qvMrqyR8+tFf8Vbrxss6zgNXsEsFKK5EVN+uH69Qg12a/OikYmd+HrVd8k/DQWnE0QEsCFDw5ZplOqHBsyGHv7ABmPWJNHskIPlMCcfPzn8buFuhEKEfacQ3Zs5wBD0HimrEDR3zEwYkbfzuvrHDMPp4I1yWIt/67jca8sTakIggSpa864bcLUTSfWf7/9b1bGhV0mCjfa1hnHQW5TfUILjzkm3e1xpasSFkNieXnRBUZsI02CuRnjjI9ppXQ97bAEnJoKYO/in+NPGaLWHSiEiWsmp6Bu4fWqZN4Gb01FaQ4sVNoLDkLFg2wG7nvycx73ePFGlqRC2LaxGqrUPAirXQdGs9sbFUKZhUUnigdrKzPYBuzLCJWyRKvAtSXR4jW6j9H"
   },
   {
    "id": "hal",
@@ -56,5 +57,5 @@
    "photo": "people/james-8869ce4f.jpg"
   }
  ],
- "rev": 19
+ "rev": 20
 }
