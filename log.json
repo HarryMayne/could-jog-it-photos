@@ -44,7 +44,12 @@
    "id": "za",
    "name": "Za",
    "photo": "people/za-d4acd459.jpg"
+  },
+  {
+   "id": "tossy",
+   "name": "Tossy",
+   "photo": "people/tossy-120d1938.jpg"
   }
  ],
- "rev": 9
+ "rev": 10
 }
