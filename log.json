@@ -4,7 +4,10 @@
  "planned": [
   {
    "runId": "waterloo-city-waterloo-bank",
-   "date": "2027-01-02"
+   "date": "2027-01-02",
+   "guests": [
+    "Tossy"
+   ]
   }
  ],
  "people": [
@@ -57,5 +60,5 @@
    "photo": "people/james-8869ce4f.jpg"
   }
  ],
- "rev": 20
+ "rev": 21
 }
