@@ -31,14 +31,10 @@
    "photo": "people/griffiths-ec602818.jpg"
   },
   {
-   "id": "testtwo",
-   "name": "Testtwo"
-  },
-  {
    "id": "claude",
    "name": "Claude",
    "photo": "people/claude-7c528f7b.jpg"
   }
  ],
- "rev": 4
+ "rev": 5
 }
