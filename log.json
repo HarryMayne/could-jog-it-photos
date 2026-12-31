@@ -38,7 +38,12 @@
    "id": "testone",
    "name": "Testone",
    "photo": "people/testone-abdd3379.jpg"
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "photo": "people/claude-7c528f7b.jpg"
   }
  ],
- "rev": 2
+ "rev": 3
 }
