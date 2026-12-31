@@ -1,20 +1,6 @@
 {
  "version": 1,
- "entries": [
-  {
-   "id": "2026-12-31-piccadilly-uxbridge-cockfosters-kw3p",
-   "runId": "piccadilly-uxbridge-cockfosters",
-   "date": "2026-12-31",
-   "done": [
-    [
-     0,
-     41
-    ]
-   ],
-   "guests": [],
-   "photos": []
-  }
- ],
+ "entries": [],
  "planned": [
   {
    "runId": "waterloo-city-waterloo-bank",
@@ -50,5 +36,5 @@
    "photo": "people/claude-7c528f7b.jpg"
   }
  ],
- "rev": 6
+ "rev": 7
 }
