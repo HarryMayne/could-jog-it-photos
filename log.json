@@ -11,7 +11,7 @@
   {
    "id": "harry",
    "name": "Harry",
-   "photo": "people/harry-7be8cc53.jpg",
+   "photo": "people/harry-66674fd7.jpg",
    "host": true
   },
   {
@@ -28,15 +28,7 @@
   {
    "id": "griffiths",
    "name": "Griffiths",
-   "photo": "people/griffiths-04d68a85.jpg"
-  },
-  {
-   "id": "dowie",
-   "name": "Dowie"
-  },
-  {
-   "id": "alfie",
-   "name": "Alfie"
+   "photo": "people/griffiths-ec602818.jpg"
   }
  ]
 }
