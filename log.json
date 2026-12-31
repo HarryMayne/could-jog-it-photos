@@ -39,7 +39,12 @@
    "id": "barks",
    "name": "Barks",
    "photo": "people/barks-535c8825.jpg"
+  },
+  {
+   "id": "za",
+   "name": "Za",
+   "photo": "people/za-d4acd459.jpg"
   }
  ],
- "rev": 8
+ "rev": 9
 }
