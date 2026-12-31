@@ -29,6 +29,11 @@
    "id": "griffiths",
    "name": "Griffiths",
    "photo": "people/griffiths-ec602818.jpg"
+  },
+  {
+   "id": "testtwo",
+   "name": "Testtwo"
   }
- ]
+ ],
+ "rev": 1
 }
