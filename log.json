@@ -33,7 +33,12 @@
   {
    "id": "testtwo",
    "name": "Testtwo"
+  },
+  {
+   "id": "testone",
+   "name": "Testone",
+   "photo": "people/testone-abdd3379.jpg"
   }
  ],
- "rev": 1
+ "rev": 2
 }
