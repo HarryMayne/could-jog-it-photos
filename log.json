@@ -1,1 +1,42 @@
-{"version":1,"entries":[],"planned":[{"runId":"waterloo-city-waterloo-bank","date":"2027-01-02"}]}
+{
+ "version": 1,
+ "entries": [],
+ "planned": [
+  {
+   "runId": "waterloo-city-waterloo-bank",
+   "date": "2027-01-02"
+  }
+ ],
+ "people": [
+  {
+   "id": "harry",
+   "name": "Harry",
+   "photo": "people/harry-7be8cc53.jpg",
+   "host": true
+  },
+  {
+   "id": "hal",
+   "name": "Hal",
+   "photo": "people/hal-e9a163fa.jpg",
+   "host": true
+  },
+  {
+   "id": "dom",
+   "name": "Dom",
+   "photo": "people/dom-dd5331f4.jpg"
+  },
+  {
+   "id": "griffiths",
+   "name": "Griffiths",
+   "photo": "people/griffiths-04d68a85.jpg"
+  },
+  {
+   "id": "dowie",
+   "name": "Dowie"
+  },
+  {
+   "id": "alfie",
+   "name": "Alfie"
+  }
+ ]
+}
