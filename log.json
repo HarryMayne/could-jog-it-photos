@@ -49,7 +49,12 @@
    "id": "tossy",
    "name": "Tossy",
    "photo": "people/tossy-120d1938.jpg"
+  },
+  {
+   "id": "james",
+   "name": "James",
+   "photo": "people/james-8869ce4f.jpg"
   }
  ],
- "rev": 18
+ "rev": 19
 }
