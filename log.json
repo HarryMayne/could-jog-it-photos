@@ -1,6 +1,23 @@
 {
  "version": 1,
- "entries": [],
+ "entries": [
+  {
+   "id": "2026-12-31-waterloo-city-waterloo-bank-0-1",
+   "runId": "waterloo-city-waterloo-bank",
+   "date": "2026-12-31",
+   "done": [
+    [
+     0,
+     1
+    ]
+   ],
+   "guests": [],
+   "photos": [],
+   "plan": {
+    "date": "2027-01-02"
+   }
+  }
+ ],
  "planned": [
   {
    "runId": "waterloo-city-waterloo-bank",
@@ -51,5 +68,5 @@
    "photo": "people/tossy-120d1938.jpg"
   }
  ],
- "rev": 14
+ "rev": 15
 }
